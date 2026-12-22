@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Slipstream Relay • Alpine Circuit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong><svg viewBox="0 0 48 36" width="46" aria-hidden="true"><path fill="currentColor" d="M0 30 19 3l6 9L13 30zm17 0L33 6l15 24H37l-4-7-5 7z"/></svg> ALPINE CIRCUIT</strong>
+  <nav><button id="sound" aria-pressed="false">Sound off</button><a href="?board" target="_blank" rel="noopener">Live board ↗</a></nav>
+</header>
+<main>
+  <section id="brief">
+    <div class="label" id="pilot">45 SECOND CHALLENGE</div>
+    <h1>Slipstream <br>Relay</h1>
+    <p id="hint">Tap when the glider enters the green gate. Aim for the gold center for double base points.</p>
+    <button id="go">Start flight →</button>
+    <small id="keys">CLICK · TAP · SPACE</small>
+  </section>
+  <section id="dial" aria-label="Flight timing dial">
+    <canvas width="1000" height="1000"></canvas>
+    <div id="hud"><b id="time">45.0 s</b><output id="score">0</output><span id="status">READY</span></div>
+  </section>
+  <aside>
+    <div class="label"><i></i> TODAY’S TOP 8</div>
+    <h2>Flight board</h2>
+    <ol></ol>
+    <small id="storage">LOCAL SCORES · DAILY RESET</small>
+  </aside>
+</main>
+<footer><span>01 &nbsp; / &nbsp; SUMMIT PASS</span><span>ALT &nbsp; 3,840 M</span></footer>
+<script type="module" src="game.js"></script>
+</body>
+</html>
